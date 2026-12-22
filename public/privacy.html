@@ -6,36 +6,29 @@
   <title>Privacy Policy — tigor.dev</title>
   <meta name="description" content="Privacy policy for tigor.dev, including what Google sign-in data the app receives, why, and how to request deletion.">
   <link rel="canonical" href="https://tigor.dev/privacy">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b221e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-style='italic' text-anchor='middle' fill='%23f3eee3'%3Et%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e1112'/%3E%3Cpath d='M7 9l7 7-7 7' stroke='%235fd477' stroke-width='3' fill='none'/%3E%3Cpath d='M16 23h9' stroke='%23d8dbd6' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preload" href="/fonts/commit-mono-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
+  <script src="/theme.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="/"><span class="brand-mark">t</span>igor.dev</a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="/#about">About</a>
-        <a href="/#work">Work</a>
-        <a href="/#experience">Experience</a>
-        <a href="/#contact">Contact</a>
+  <div class="titlebar">
+    <div class="col">
+      <span><strong>tigor@dev</strong>:~/privacy</span>
+      <span>
         <input class="theme-toggle" type="checkbox" id="theme-toggle">
-        <label class="theme-button" for="theme-toggle" title="Toggle color theme">
-          <span class="light-label">Dark</span><span class="dark-label">Light</span>
-          <span class="visually-hidden">appearance</span>
-        </label>
-      </nav>
+        <label class="theme-button" for="theme-toggle" title="Toggle color theme">[ <span class="off">light</span><span class="on">dark</span> ]</label>
+      </span>
     </div>
-  </header>
+  </div>
 
-  <main id="main" class="legal">
-    <div class="wrap legal-inner">
+  <main id="main" class="col doc">
+    <p class="cmd"><span class="ps">$</span>cat privacy.md</p>
+    <div class="body">
       <h1>Privacy Policy</h1>
-      <p class="legal-date">Effective: December 22, 2026</p>
+      <p class="dim">Effective: December 22, 2026</p>
 
       <p>This policy explains how <strong>tigor.dev</strong> (the “Site”) and its Google sign-in integration (the “App”) handle your information.</p>
 
@@ -61,7 +54,7 @@
       <p>You can request access to, correction of, or deletion of your data at any time by emailing <a href="mailto:tigor.hutasuhut@gmail.com">tigor.hutasuhut@gmail.com</a>. Include the Google account email you used to sign in. We will respond as soon as reasonably possible and delete the associated data unless we are legally required to keep it.</p>
 
       <h2>Cookies and site analytics</h2>
-      <p>This static website does not set advertising cookies or run third-party analytics trackers. Hosting infrastructure may keep standard request logs for security and reliability. The App may use strictly necessary cookies or tokens to keep you signed in.</p>
+      <p>This static website does not set advertising cookies or run third-party analytics trackers. It stores one local preference (light or dark theme) in your browser. Hosting infrastructure may keep standard request logs for security and reliability. The App may use strictly necessary cookies or tokens to keep you signed in.</p>
 
       <h2>Changes</h2>
       <p>We may update this policy as the Site or App changes. The effective date at the top will be revised, and material changes will be reflected on this page.</p>
@@ -71,14 +64,21 @@
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© 2026 Tigor Hutasuhut · tigor.dev</p>
-      <div class="footer-links">
-        <a href="https://github.com/tigorlazuardi">GitHub</a>
-        <a href="mailto:tigor.hutasuhut@gmail.com">Email</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
+  <footer class="statusbar">
+    <div class="col">
+      <nav aria-label="Primary">
+        <a class="sess" href="/">tigor.dev</a>
+        <a href="/#about">about</a>
+        <a href="/#work">work</a>
+        <a href="/#cv">cv</a>
+        <a href="/#contact">contact</a>
+      </nav>
+      <div class="right">
+        <a href="/privacy">privacy</a>
+        <span class="sep">|</span>
+        <a href="/terms">terms</a>
+        <span class="sep">|</span>
+        <span>&copy; 2026</span>
       </div>
     </div>
   </footer>

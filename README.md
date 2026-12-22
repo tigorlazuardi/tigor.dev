@@ -1,6 +1,6 @@
 # tigor.dev
 
-Static personal site for [tigor.dev](https://tigor.dev). Plain HTML/CSS, no framework, no build step, no JavaScript.
+Static personal site for [tigor.dev](https://tigor.dev). Plain HTML/CSS, no framework, no build step. Terminal/TUI look, Commit Mono (SIL OFL, self-hosted in `public/fonts/`). One tiny `theme.js` persists the manual light/dark toggle; the site works without it.
 
 ## Deploy
 
